@@ -1,0 +1,13 @@
+# Dependabot version updates。
+# 現時点で third-party dependency は 0 件だが、将来の依存追加・CI toolchain 追加に
+# 備えて ecosystem を先行登録する（docs/dependency-review-2026-11-29.md §4-2）。
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
